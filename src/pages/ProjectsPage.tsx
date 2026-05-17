@@ -66,7 +66,7 @@ const ProjectsPage: React.FC = () => {
                 {project.link ? (
                   <a href={project.link} className="project-btn" target="_blank" rel="noopener noreferrer">عرض المشروع</a>
                 ) : (
-                  <span className="project-btn" style={{ background: '#94a3b8', cursor: 'default' }}>قريباً</span>
+                  <span className="project-btn" style={{ background: '#10b981', cursor: 'default' }}>تم التسليم</span>
                 )}
               </div>
             </div>
