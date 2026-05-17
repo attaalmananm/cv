@@ -62,29 +62,29 @@ const Home: React.FC = () => {
       <section id="skills" className="skills">
         <div className="container">
           <h2 className="section-title">مهاراتي وخبراتي التقنية</h2>
-          <div className="skills-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1.5rem', textAlign: 'center' }}>
-            <div className="skill-card" style={{ padding: '1.5rem', background: 'var(--white)', borderRadius: '10px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)' }}>
-              <h3 style={{ fontSize: '1.2rem', color: 'var(--primary-color)' }}>تحليل البيانات</h3>
+          <div className="skills-grid">
+            <div className="skill-card">
+              <h3>تحليل البيانات</h3>
               <p>Microsoft Excel (مستوى متقدم)</p>
             </div>
-            <div className="skill-card" style={{ padding: '1.5rem', background: 'var(--white)', borderRadius: '10px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)' }}>
-              <h3 style={{ fontSize: '1.2rem', color: 'var(--primary-color)' }}>الأعمال المكتبية</h3>
+            <div className="skill-card">
+              <h3>الأعمال المكتبية</h3>
               <p>مجموعة Microsoft Office بالكامل</p>
             </div>
-            <div className="skill-card" style={{ padding: '1.5rem', background: 'var(--white)', borderRadius: '10px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)' }}>
-              <h3 style={{ fontSize: '1.2rem', color: 'var(--primary-color)' }}>الذكاء الاصطناعي</h3>
+            <div className="skill-card">
+              <h3>الذكاء الاصطناعي</h3>
               <p>استخدام أدوات AI لزيادة الإنتاجية</p>
             </div>
-            <div className="skill-card" style={{ padding: '1.5rem', background: 'var(--white)', borderRadius: '10px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)' }}>
-              <h3 style={{ fontSize: '1.2rem', color: 'var(--primary-color)' }}>الدعم التقني</h3>
+            <div className="skill-card">
+              <h3>الدعم التقني</h3>
               <p>تنصيب وصيانة أنظمة التشغيل</p>
             </div>
-            <div className="skill-card" style={{ padding: '1.5rem', background: 'var(--white)', borderRadius: '10px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)' }}>
-              <h3 style={{ fontSize: '1.2rem', color: 'var(--primary-color)' }}>المحاسبة</h3>
+            <div className="skill-card">
+              <h3>المحاسبة</h3>
               <p>إدارة الحسابات والتدقيق المالي</p>
             </div>
-            <div className="skill-card" style={{ padding: '1.5rem', background: 'var(--white)', borderRadius: '10px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)' }}>
-              <h3 style={{ fontSize: '1.2rem', color: 'var(--primary-color)' }}>السمات الشخصية</h3>
+            <div className="skill-card">
+              <h3>السمات الشخصية</h3>
               <p>التعلم السريع والعمل المنظم</p>
             </div>
           </div>

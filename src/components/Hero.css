@@ -1,6 +1,7 @@
 .hero {
-  background: var(--white);
-  padding: 8rem 0;
+  padding: 8rem 0 6rem;
+  background: linear-gradient(135deg, #fff 0%, #f0f4ff 100%);
+  overflow: hidden;
 }
 
 .hero-container {
@@ -16,72 +17,87 @@
 
 .hero-content h1 {
   font-size: 3.5rem;
-  line-height: 1.1;
-  margin-bottom: 1rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(90deg, var(--primary-color), #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .subtitle {
   font-size: 1.5rem;
-  color: var(--primary-color);
-  font-weight: 600;
-  margin-bottom: 1.5rem;
+  color: var(--secondary-color);
+  margin-bottom: 2rem;
+  font-weight: 500;
 }
 
 .description {
-  font-size: 1.1rem;
-  margin-bottom: 2rem;
-  color: var(--secondary-color);
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin-bottom: 3rem;
+  line-height: 1.8;
 }
 
 .hero-btns {
   display: flex;
-  gap: 1rem;
-}
-
-.btn-outline {
-  background: transparent;
-  border: 2px solid var(--primary-color);
-  color: var(--primary-color);
-}
-
-.btn-whatsapp {
-  background: #25d366;
-  color: white;
+  gap: 1.5rem;
 }
 
 .hero-image {
   flex: 1;
   display: flex;
   justify-content: center;
+  position: relative;
+}
+
+.hero-image::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-light);
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  z-index: 0;
+  transform: rotate(-10deg);
 }
 
 .profile-img {
-  width: 350px;
-  height: 350px;
+  width: 400px;
+  height: 400px;
   object-fit: cover;
-  border-radius: 50%;
-  border: 5px solid var(--white);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-  transition: var(--transition);
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  z-index: 1;
+  border: 8px solid var(--white);
+  box-shadow: var(--shadow-md);
 }
 
-.profile-img:hover {
-  transform: scale(1.02);
+.btn-whatsapp {
+  background-color: #25d366;
+  color: white;
 }
 
-@media (max-width: 768px) {
+.btn-whatsapp:hover {
+  background-color: #128c7e;
+}
+
+@media (max-width: 992px) {
   .hero-container {
     flex-direction: column-reverse;
     text-align: center;
-    gap: 2rem;
+    gap: 3rem;
   }
-  
+  .hero-content h1 {
+    font-size: 2.75rem;
+  }
+  .description {
+    margin: 0 auto 2.5rem;
+  }
   .hero-btns {
     justify-content: center;
   }
-  
   .profile-img {
-    width: 250px;
-    height: 250px;
+    width: 300px;
+    height: 300px;
   }
 }
