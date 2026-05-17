@@ -6,7 +6,7 @@ import './styles/global.css';
 
 function App() {
   return (
-    <Router>
+    <Router basename="/cv">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
