@@ -7,18 +7,18 @@ const Hero: React.FC = () => {
     <section className="hero">
       <div className="container hero-container">
         <div className="hero-content">
-          <h1>Hi, I'm Attaalmanan</h1>
-          <p className="subtitle">Accountant | Technical Expert & AI Tools Specialist</p>
+          <h1>مرحباً، أنا عطاالمنان</h1>
+          <p className="subtitle">محاسب | خبير تقني ومتخصص في أدوات الذكاء الاصطناعي</p>
           <p className="description">
-            I combine accounting precision with the efficiency of modern technologies and AI to develop smart and innovative solutions.
+            أجمع بين دقة المحاسبة وكفاءة التقنيات الحديثة والذكاء الاصطناعي لتطوير حلول ذكية ومبتكرة.
           </p>
           <div className="hero-btns">
-            <a href="https://wa.me/966598089498" target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">WhatsApp</a>
-            <a href="tel:+966598089498" className="btn btn-outline">Call Now</a>
+            <a href="https://wa.me/966598089498" target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">واتساب</a>
+            <a href="tel:+966598089498" className="btn btn-outline">اتصل الآن</a>
           </div>
         </div>
         <div className="hero-image">
-          <img src={profileImg} alt="Attaalmanan Mohammed Ahmed" className="profile-img" />
+          <img src={profileImg} alt="عطاالمنان محمد أحمد" className="profile-img" />
         </div>
       </div>
     </section>

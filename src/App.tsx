@@ -13,7 +13,7 @@ function App() {
         <Route path="/projects" element={<ProjectsPage />} />
       </Routes>
       <footer style={{ textAlign: 'center', padding: '2rem', background: 'var(--white)', marginTop: '4rem' }}>
-        <p>&copy; {new Date().getFullYear()} Attaalmanan Mohammed Ahmed. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} عطاالمنان محمد أحمد. جميع الحقوق محفوظة.</p>
       </footer>
     </Router>
   );
