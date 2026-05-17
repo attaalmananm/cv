@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import './ProjectsPage.css';
 
 import project1_1 from '../assets/project1-1.JPG';
@@ -13,6 +13,7 @@ interface Project {
   image: string;
   link?: string;
 }
+
 const projects: Project[] = [
   {
     id: 1,
@@ -38,12 +39,19 @@ const projects: Project[] = [
 ];
 
 const ProjectsPage: React.FC = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="projects-page">
       <div className="container">
-        <h1 className="section-title">مشاريعي وبرامجي</h1>
+        <div className="projects-header">
+          <h1>مشاريعي وبرامجي</h1>
+          <p>استعراض لمجموعة من الحلول التقنية والأنظمة المحاسبية التي قمت بتطويرها لتبسيط الأعمال وزيادة الكفاءة.</p>
+        </div>
+        
         <div className="projects-grid">
-...
           {projects.map(project => (
             <div key={project.id} className="project-card">
               <div className="project-image-container">
@@ -55,7 +63,11 @@ const ProjectsPage: React.FC = () => {
                 <div className="tech-stack">
                   {project.tech.map(t => <span key={t} className="tech-tag">{t}</span>)}
                 </div>
-                {project.link && <a href={project.link} className="btn" target="_blank" rel="noopener noreferrer">عرض المشروع</a>}
+                {project.link ? (
+                  <a href={project.link} className="project-btn" target="_blank" rel="noopener noreferrer">عرض المشروع</a>
+                ) : (
+                  <span className="project-btn" style={{ background: '#94a3b8', cursor: 'default' }}>قريباً</span>
+                )}
               </div>
             </div>
           ))}
