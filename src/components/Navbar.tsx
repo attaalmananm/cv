@@ -7,24 +7,24 @@ const Navbar: React.FC = () => {
     <nav className="navbar">
       <div className="container nav-container">
         <div className="logo">
-          <NavLink to="/">معرض أعمالي</NavLink>
+          <NavLink to="/">My Portfolio</NavLink>
         </div>
         <ul className="nav-links">
           <li>
             <NavLink to="/" end className={({ isActive }) => isActive ? 'active' : ''}>
-              الرئيسية
+              Home
             </NavLink>
           </li>
           <li>
             <NavLink to="/projects" className={({ isActive }) => isActive ? 'active' : ''}>
-              مشاريعي
+              Projects
             </NavLink>
           </li>
           <li>
-            <a href="https://wa.me/966598089498" target="_blank" rel="noopener noreferrer" className="whatsapp-link">واتساب</a>
+            <a href="https://wa.me/966598089498" target="_blank" rel="noopener noreferrer" className="whatsapp-link">WhatsApp</a>
           </li>
           <li>
-            <a href="tel:+966598089498" className="contact-link">اتصل بي</a>
+            <a href="tel:+966598089498" className="contact-link">Contact Me</a>
           </li>
         </ul>
       </div>
