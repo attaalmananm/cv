@@ -41,6 +41,7 @@ const projects: Project[] = [
 const ProjectsPage: React.FC = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.title = "مشاريعي وبرامجي | عطاالمنان محمد أحمد";
   }, []);
 
   return (

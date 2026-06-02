@@ -1,9 +1,13 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Hero from '../components/Hero';
 import ContactForm from '../components/ContactForm';
 import './About.css';
 
 const Home: React.FC = () => {
+  useEffect(() => {
+    document.title = "عطاالمنان محمد أحمد | محاسب ومحلل بيانات وخبير تقني";
+  }, []);
+
   return (
     <main>
       <Hero />
