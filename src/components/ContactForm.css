@@ -77,14 +77,14 @@
   color: #166534;
 }
 
-.btn-whatsapp {
+.whatsapp-box .btn-whatsapp {
   background-color: #25d366;
   color: white;
   border: none;
   width: 100%;
 }
 
-.btn-whatsapp:hover {
+.whatsapp-box .btn-whatsapp:hover {
   background-color: #128c7e;
   transform: translateY(-2px);
 }

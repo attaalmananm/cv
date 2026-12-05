@@ -3,7 +3,7 @@ import './ProjectsPage.css';
 
 import project1_1 from '../assets/project1-1.JPG';
 import project2_1 from '../assets/project2-1.JPG';
-import portfolio_thumb from '../assets/hero.png';
+import portfolio_thumb from '../assets/portfolio-site.jpg';
 
 interface Project {
   id: number;
@@ -32,7 +32,7 @@ const projects: Project[] = [
   {
     id: 3,
     title: "موقع معرض الأعمال الشخصي (الموقع الحالي)",
-    description: "تطوير موقع ويب متكامل لعرض السيرة الذاتية والمشاريع التقنية. يتميز بتصميم عصري متجاوب يدعم اللغة العربية بشكل كامل، مع التركيز على سرعة الأداء وتجربة المستخدم السلسة.",
+    description: "الموقع الشخصي الحالي، مبني بـ React وTypeScript لعرض السيرة الذاتية والمشاريع التقنية. يتميز بتصميم عصري متجاوب يدعم اللغة العربية بالكامل، مع نموذج تواصل مباشر وسرعة تحميل عالية.",
     tech: ["React", "TypeScript", "Vite", "Vanilla CSS"],
     image: portfolio_thumb,
   }
@@ -67,7 +67,7 @@ const ProjectsPage: React.FC = () => {
                 {project.link ? (
                   <a href={project.link} className="project-btn" target="_blank" rel="noopener noreferrer">عرض المشروع</a>
                 ) : (
-                  <span className="project-btn" style={{ background: '#10b981', cursor: 'default' }}>تم التسليم</span>
+                  <span className="project-badge">تم التسليم</span>
                 )}
               </div>
             </div>
