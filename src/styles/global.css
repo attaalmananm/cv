@@ -29,8 +29,7 @@ body {
   background-color: var(--background-color);
   color: var(--text-color);
   line-height: 1.7;
-  direction: rtl;
-  text-align: right;
+  text-align: start;
   overflow-x: hidden;
 }
 
