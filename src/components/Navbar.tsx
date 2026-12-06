@@ -4,7 +4,7 @@ import { useLanguage } from '../i18n/LanguageContext';
 import './Navbar.css';
 
 const Navbar: React.FC = () => {
-  const { c, toggle } = useLanguage();
+  const { c, lang, toggle } = useLanguage();
 
   return (
     <nav className="navbar">
@@ -30,7 +30,7 @@ const Navbar: React.FC = () => {
             <a href="tel:+966598089498" className="contact-link">{c.nav.call}</a>
           </li>
           <li>
-            <button type="button" className="lang-toggle" onClick={toggle} aria-label="Switch language">
+            <button type="button" className="lang-toggle" onClick={toggle} aria-label={lang === 'ar' ? 'EN - Switch to English' : 'ع - التبديل إلى العربية'}>
               {c.nav.toggle}
             </button>
           </li>

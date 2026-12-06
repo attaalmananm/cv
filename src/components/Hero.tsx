@@ -1,7 +1,7 @@
 import React from 'react';
 import { useLanguage } from '../i18n/LanguageContext';
 import './Hero.css';
-import profileImg from '../assets/profile.jpg';
+import profileImg from '../assets/profile.webp';
 
 const Hero: React.FC = () => {
   const { c } = useLanguage();
@@ -19,7 +19,7 @@ const Hero: React.FC = () => {
           </div>
         </div>
         <div className="hero-image">
-          <img src={profileImg} alt={c.meta.jsonldName} className="profile-img" />
+          <img src={profileImg} alt={c.meta.jsonldName} className="profile-img" width={800} height={1067} fetchPriority="high" decoding="async" />
         </div>
       </div>
     </section>

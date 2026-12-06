@@ -2,9 +2,9 @@ import React, { useEffect } from 'react';
 import { useLanguage } from '../i18n/LanguageContext';
 import './ProjectsPage.css';
 
-import project1_1 from '../assets/project1-1.JPG';
-import project2_1 from '../assets/project2-1.JPG';
-import portfolio_thumb from '../assets/portfolio-site.jpg';
+import project1_1 from '../assets/project1-1.webp';
+import project2_1 from '../assets/project2-1.webp';
+import portfolio_thumb from '../assets/portfolio-site.webp';
 
 const projectImages = [project1_1, project2_1, portfolio_thumb];
 const projectLinks: (string | undefined)[] = [undefined, undefined, undefined];
