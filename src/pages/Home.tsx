@@ -27,10 +27,6 @@ const Home: React.FC = () => {
                 <span>{c.about.nationalityValue}</span>
               </div>
               <div className="info-item">
-                <span className="info-label">{c.about.age}</span>
-                <span>{c.about.ageValue}</span>
-              </div>
-              <div className="info-item">
                 <span className="info-label">{c.about.location}</span>
                 <span>{c.about.locationValue}</span>
               </div>
